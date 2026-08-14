@@ -1,0 +1,10 @@
+spring.application.name=Session02_ChatModel
+spring:
+  application:
+    name: Demo_10082026
+  ai:
+    openai:
+      base-url: https://generativelanguage.googleapis.com/v1beta/openai/
+      api-key:
+      chat:
+        model: gemini-flash-lite-latest
