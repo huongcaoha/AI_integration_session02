@@ -1,7 +1,7 @@
-spring.application.name=Session02_ChatModel
+
 spring:
   application:
-    name: Demo_10082026
+    name: Session02_ChatModel
   ai:
     openai:
       base-url: https://generativelanguage.googleapis.com/v1beta/openai/
